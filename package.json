@@ -1,0 +1,29 @@
+{
+  "name": "venice-stealer",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "bin": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "better-sqlite3": "^11.5.0",
+    "fs-extra": "^11.2.0",
+    "koffi": "^2.9.0"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "6.20.0",
+    "pkg-fetch": "^3.5.2",
+    "rcedit": "^5.0.2",
+    "resedit-cli": "2.0.1"
+  },
+  "pkg": {
+    "assets": [
+      "node_modules/better-sqlite3/build/Release/*.node",
+      "node_modules/koffi/build/koffi/win32_x64/*.node"
+    ]
+  }
+}
